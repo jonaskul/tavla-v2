@@ -1,0 +1,8 @@
+{
+  "name": "Tavla",
+  "description": "Elektrisk installasjonsdokumentasjon og skapmontasje for norske hjem med kursoversikt, koblingspunkter og utstyr.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
